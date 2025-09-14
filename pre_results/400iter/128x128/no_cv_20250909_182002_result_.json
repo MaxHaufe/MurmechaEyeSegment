@@ -1,0 +1,1 @@
+{"cv": null, "n_iter": 400, "params": {"lower_h": 37, "lower_s": 25, "lower_v": 40, "upper_h": 95, "upper_s": 202, "upper_v": 105, "kSizeGaussian": 7, "sigma": 0.31850413672802436, "kSizeClose": 13, "filterThresh": 13, "poleDistThresh": 9, "pruningMinThick": 4, "pruningMaxThick": 28, "bufSize": 45}, "score": 665.5, "seed": 709730906, "timestamp": "2025-09-09T18:20:02.393426"}

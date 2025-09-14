@@ -1,0 +1,16 @@
+{
+    "lower_h": 35,
+    "lower_s": 17,
+    "lower_v": 42,
+    "upper_h": 104,
+    "upper_s": 246,
+    "upper_v": 197,
+    "kSizeGaussian": 9,
+    "sigma": 0.26288408748945447,
+    "kSizeClose": 9,
+    "filterThresh": 10,
+    "poleDistThresh": 3,
+    "pruningMinThick": 2,
+    "pruningMaxThick": 3,
+    "bufSize": 29
+}

@@ -1,0 +1,1 @@
+{"cv": "2_own", "n_iter": 400, "params": {"lower_h": 51, "lower_s": 14, "lower_v": 35, "upper_h": 93, "upper_s": 250, "upper_v": 170, "kSizeGaussian": 3, "sigma": 0.5988187917457313, "kSizeClose": 9, "filterThresh": 17, "poleDistThresh": 9, "pruningMinThick": 4, "pruningMaxThick": 8, "bufSize": 100}, "score": 386.0, "seed": 4048123622, "timestamp": "2025-09-09T18:20:09.004761"}

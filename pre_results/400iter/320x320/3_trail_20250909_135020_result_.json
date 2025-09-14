@@ -1,0 +1,1 @@
+{"cv": "3_trail", "n_iter": 400, "params": {"lower_h": 25, "lower_s": 55, "lower_v": 40, "upper_h": 84, "upper_s": 226, "upper_v": 239, "kSizeGaussian": 5, "sigma": 4.684319023718037, "kSizeClose": 15, "filterThresh": 11, "poleDistThresh": 20, "pruningMinThick": 3, "pruningMaxThick": 4, "bufSize": 81}, "score": 518.5, "seed": 1367385543, "timestamp": "2025-09-09T13:50:20.047651"}

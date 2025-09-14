@@ -1,0 +1,46 @@
+{
+  "center": {
+    "x": 321,
+    "y": 253
+  },
+  "radius_outer": 239,
+  "radius_inner": 75,
+  "pole0left": [
+    {"x": 314, "y": 179},
+    {"x": 303, "y": 13}
+  ],
+  "pole0right": [
+    {"x": 335, "y": 179},
+    {"x": 363, "y": 15}
+  ],
+  "pole1left": [
+    {"x": 390, "y": 289},
+    {"x": 538, "y": 355}
+  ],
+  "pole1right": [
+    {"x": 380, "y": 300},
+    {"x": 506, "y": 406}
+  ],
+  "pole2left": [
+    {"x": 254, "y": 294},
+    {"x": 124, "y": 387}
+  ],
+  "pole2right": [
+    {"x": 249, "y": 280},
+    {"x": 97, "y": 333}
+  ],
+  "lower_h": 55,
+  "lower_s": 3,
+  "lower_v": 41,
+  "upper_h": 91,
+  "upper_s": 216,
+  "upper_v": 255,
+  "kSizeGaussian": 5,
+  "sigma": 1.5,
+  "kSizeClose": 3,
+  "filterThresh": 20,
+  "poleDistThresh": 50,
+  "pruningMinThick": 6,
+  "pruningMaxThick": 22,
+  "bufSize": 75
+}
